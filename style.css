@@ -1,0 +1,49 @@
+body{
+    margin: 0; /* прибирає відступи браузера за замовчуванням */
+    font-family: 'inter', sans-serif;
+}
+/* #region header */
+.header{
+    display:flex; 
+    flex-direction: column; 
+    justify-content: space-between;
+    box-sizing: border-box; /* враховує бордери і падінги в розміри елемента */;
+    height: 100vh; /* висота шапки на весь екран */
+    padding: 64px 120px; /* відступи зверху і знизу 64px, зліва і справа 120px */
+    background-image: url('images/header-bg.png'); /* додає фонове зображення */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header__top {
+    box-sizing: border-box;
+    display: flex; /* за замовчуванням ставить елементи в ряд */ 
+    justify-content: space-between; /* розподіляє елементи по краях */
+}
+/* #endregion*/
+/* #region menu */
+.menu{
+    box-sizing: border-box;
+    height: 100vh;
+    padding: 64px 120px;
+    background: #E8EFF9;
+}
+.menu__top{
+    margin-bottom: 64px;
+    display: flex; /* за замовчуванням ставить елементи в ряд */ 
+    justify-content: space-between; /* розподіляє елементи по краях */
+}
+/* #endregion */
+
+.nav{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.nav__link{
+    color: black; 
+    text-decoration: none; 
+    font-weight: 700;
+   font-style: 22px;
+   line-height: 22px;
+}
